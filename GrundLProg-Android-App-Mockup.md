@@ -1,4 +1,4 @@
-[Start Side](https://drive.google.com/file/d/1DMsGT19h82OsgEqJYOJi3CwjXfVd_XPy/view?usp=sharing)
+![Start Side](https://github.com/Danishraven/Studieteknik/blob/main/H1%20GrundLProg%20app%20Mockup%201.png)
 
 [Valg Elev/Lærer](https://drive.google.com/file/d/1Uu8nUccmuWHCmHcyQeTqRjExi4FtxB-b/view?usp=sharing)
 
