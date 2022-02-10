@@ -2,7 +2,7 @@
 
 [Valg Elev/Lærer](https://drive.google.com/file/d/1Uu8nUccmuWHCmHcyQeTqRjExi4FtxB-b/view?usp=sharing)
 
-![Valg Fag](https://drive.google.com/file/d/1wRIdbkLnzRRGgsuOJPTFi03Et5nIJET6/view?usp=sharing)
+[Valg Fag](https://drive.google.com/file/d/1wRIdbkLnzRRGgsuOJPTFi03Et5nIJET6/view?usp=sharing)
 
 [Return Elev](https://drive.google.com/file/d/1cNyZFMk3aft5nfVf6coWA1ccM7ptKsh8/view?usp=sharing)
 
